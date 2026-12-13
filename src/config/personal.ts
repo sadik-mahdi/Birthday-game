@@ -64,24 +64,23 @@ export const personal = {
   ] as MemoryCard[],
 
   // Level 4 — 5 to 8 questions. `answer` is 0-based.
-  quiz: [
-    { q: "Where did we first meet?", options: ["Option A", "Option B", "Option C", "Option D"], answer: 1, wrongLine: "Hmm, are you sure? 😏" }, // TODO
-    { q: "What was our first meal together?", options: ["Option A", "Option B", "Option C", "Option D"], answer: 0, wrongLine: "I'm a little hurt 🥲" }, // TODO
-    { q: "What's my most annoying habit? 😅", options: ["Option A", "Option B", "Option C", "Option D"], answer: 2, wrongLine: "Wow, there's more than one? 😳" }, // TODO
-    { q: "What's our song?", options: ["Option A", "Option B", "Option C", "Option D"], answer: 3, wrongLine: "Sing it with me… no? 🎶" }, // TODO
-    { q: "Who loves you most?", options: ["MY NAME", "MY NAME", "MY NAME", "MY NAME"], answer: 0, wrongLine: "", allCorrect: true }, // TODO: put your name
+quiz: [
+    { q: "Where did we first meet?", options: ["Classroom", "Outside Campus", "In front of AB$", "just inside of Main Gate"], answer: 2, wrongLine: "Hmm, are you sure? 😏" }, // TODO
+    { q: "What was our first meal together?", options: ["Kacchi", "Khichuri", "Rice with Prawn", "Chowmin"], answer: 2, wrongLine: "I'm a little hurt 🥲" }, // TODO
+    { q: "What's my most annoying habit? 😅", options: ["Jhogra", "Khochano", "Just love u", "Koshto diye feli"], answer: 2, wrongLine: "Akta mair dibo pasar upore gulugulu 😳" }, // TODO
+    { q: "What i love about you most?", options: ["Your smile", "Your eyes", "Your hair", "Your vuri"], answer: 0, wrongLine: "Babe you're so hot..! think again 🎶" }, // TODO
+    { q: "Who loves you most?", options: ["Sadik", "Mahdi", "Me", "Your love"], answer: 0, wrongLine: "I love you Saima", allCorrect: true }, // TODO: put your name
   ] as QuizQuestion[],
 
   // Finale slideshow — 8 to 15 photos. Caption can be "".
   slideshow: [
-    { photo: "photos/10.jpg", caption: "" },
     { photo: "photos/11.jpg", caption: "" },
     { photo: "photos/12.jpg", caption: "" },
     { photo: "photos/13.jpg", caption: "" },
     { photo: "photos/14.jpg", caption: "" },
     { photo: "photos/15.jpg", caption: "" },
     { photo: "photos/16.jpg", caption: "" },
-    { photo: "photos/17.jpg", caption: "" },
+    { photo: "photos/17.jpeg", caption: "" },
   ] as SlidePhoto[],
 
   // The most important part ❤️  (\n = new line)
