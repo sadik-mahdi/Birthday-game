@@ -35,9 +35,9 @@ export interface SlidePhoto {
 }
 
 export const personal = {
-  herName: "SAIMA SIKDER TANNI", // TODO
-  nickname: "SAIMA", // TODO
-  myName: "SADIK", // TODO
+  herName: "SAIMA ", // TODO
+  nickname: "Tanni", // TODO
+  myName: "Sadik", // TODO
   birthdayAge: 24, // optional; 0 = don't show
 
   introLines: [
