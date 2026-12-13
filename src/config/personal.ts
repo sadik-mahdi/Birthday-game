@@ -55,7 +55,7 @@ export const personal = {
 
   // Level 2 — exactly 6 entries (6 pairs).
   memoryCards: [
-    { photo: "photos/1.jpeg", caption: "Our first date at ___" }, // TODO
+    { photo: "photos/1.jpeg", caption: "Our first date outside" }, // TODO
     { photo: "photos/2.jpeg", caption: "That time you were looking awesome in this dress" }, // TODO
     { photo: "photos/3.jpeg", caption: "Our trip to nodir par" }, // TODO
     { photo: "photos/4.jpeg", caption: "I felt peace" }, // TODO
@@ -65,7 +65,7 @@ export const personal = {
 
   // Level 4 — 5 to 8 questions. `answer` is 0-based.
   quiz: [
-    { q: "Where did we first meet?", options: ["Classroom", "Outside Campus", "In front of AB$", "just inside of Main Gate"], answer: 2, wrongLine: "Hmm, are you sure? 😏" }, // TODO
+    { q: "Where did we first meet?", options: ["Classroom", "Outside Campus", "In front of AB4", "just inside of Main Gate"], answer: 2, wrongLine: "Hmm, are you sure? 😏" }, // TODO
     { q: "What was our first meal together?", options: ["Kacchi", "Khichuri", "Rice with Prawn", "Chowmin"], answer: 2, wrongLine: "I'm a little hurt 🥲" }, // TODO
     { q: "What's my most annoying habit? 😅", options: ["Jhogra", "Khochano", "Just love u", "Koshto diye feli"], answer: 2, wrongLine: "Akta mair dibo pasar upore gulugulu 😳" }, // TODO
     { q: "What i love about you most?", options: ["Your smile", "Your eyes", "Your hair", "Your vuri"], answer: 0, wrongLine: "Babe you're so hot..! think again 🎶" }, // TODO
