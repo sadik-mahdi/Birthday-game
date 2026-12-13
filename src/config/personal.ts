@@ -55,16 +55,16 @@ export const personal = {
 
   // Level 2 — exactly 6 entries (6 pairs).
   memoryCards: [
-    { photo: "photos/01.jpg", caption: "Our first date at ___" }, // TODO
-    { photo: "photos/02.jpg", caption: "That time we ___" }, // TODO
-    { photo: "photos/03.jpg", caption: "Our trip to ___" }, // TODO
-    { photo: "photos/04.jpg", caption: "Your laugh when ___" }, // TODO
-    { photo: "photos/05.jpg", caption: "The night we ___" }, // TODO
-    { photo: "photos/06.jpg", caption: "My favourite day: ___" }, // TODO
+    { photo: "photos/01.jpeg", caption: "Our first date at ___" }, // TODO
+    { photo: "photos/02.jpeg", caption: "That time you were looking awesome in this dress" }, // TODO
+    { photo: "photos/03.jpeg", caption: "Our trip to nodir par" }, // TODO
+    { photo: "photos/04.jpeg", caption: "I felt peace" }, // TODO
+    { photo: "photos/05.jpeg", caption: "The afternoon we had really fun together" }, // TODO
+    { photo: "photos/06.jpeg", caption: "Your prettiest version" }, // TODO
   ] as MemoryCard[],
 
   // Level 4 — 5 to 8 questions. `answer` is 0-based.
-quiz: [
+  quiz: [
     { q: "Where did we first meet?", options: ["Classroom", "Outside Campus", "In front of AB$", "just inside of Main Gate"], answer: 2, wrongLine: "Hmm, are you sure? 😏" }, // TODO
     { q: "What was our first meal together?", options: ["Kacchi", "Khichuri", "Rice with Prawn", "Chowmin"], answer: 2, wrongLine: "I'm a little hurt 🥲" }, // TODO
     { q: "What's my most annoying habit? 😅", options: ["Jhogra", "Khochano", "Just love u", "Koshto diye feli"], answer: 2, wrongLine: "Akta mair dibo pasar upore gulugulu 😳" }, // TODO
@@ -74,7 +74,6 @@ quiz: [
 
   // Finale slideshow — 8 to 15 photos. Caption can be "".
   slideshow: [
-    { photo: "photos/11.jpg", caption: "" },
     { photo: "photos/12.jpg", caption: "" },
     { photo: "photos/13.jpg", caption: "" },
     { photo: "photos/14.jpg", caption: "" },
