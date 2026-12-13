@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#1a0b24" />
+    <title>Birthday Quest 💖</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fredoka:wght@400;500;600;700&family=Pacifico&display=swap" rel="stylesheet" />
+    <style>
+      html, body {
+        margin: 0;
+        height: 100%;
+        overflow: hidden;
+        background: #1a0b24;
+        overscroll-behavior: none;
+        -webkit-tap-highlight-color: transparent;
+        -webkit-user-select: none;
+        user-select: none;
+      }
+      /* Decorative backdrop shown around the portrait game on landscape screens. */
+      body {
+        background:
+          radial-gradient(circle at 20% 25%, rgba(255, 93, 143, 0.25), transparent 40%),
+          radial-gradient(circle at 80% 75%, rgba(123, 223, 242, 0.18), transparent 45%),
+          radial-gradient(circle at 50% 50%, #2b1238, #1a0b24 70%);
+      }
+      #backdrop {
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        overflow: hidden;
+      }
+      #backdrop span {
+        position: absolute;
+        bottom: -40px;
+        font-size: 22px;
+        opacity: 0.35;
+        animation: float-up linear infinite;
+      }
+      @keyframes float-up {
+        to { transform: translateY(-115vh) rotate(25deg); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        #backdrop span { animation: none; display: none; }
+      }
+      #game {
+        position: fixed;
+        inset: 0;
+      }
+      #game canvas {
+        touch-action: none;
+        display: block;
+        border-radius: 18px;
+        box-shadow: 0 0 60px rgba(255, 93, 143, 0.25);
+      }
+      @media (max-aspect-ratio: 3/4) {
+        #game canvas { border-radius: 0; box-shadow: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="backdrop"></div>
+    <div id="game"></div>
+    <script>
+      // Floating hearts in the area around the game (landscape desktop).
+      (function () {
+        var b = document.getElementById("backdrop");
+        var glyphs = ["💖", "💕", "✨", "💗", "⭐"];
+        for (var i = 0; i < 18; i++) {
+          var s = document.createElement("span");
+          s.textContent = glyphs[i % glyphs.length];
+          s.style.left = Math.random() * 100 + "vw";
+          s.style.animationDuration = 12 + Math.random() * 14 + "s";
+          s.style.animationDelay = -Math.random() * 20 + "s";
+          s.style.fontSize = 14 + Math.random() * 18 + "px";
+          b.appendChild(s);
+        }
+      })();
+    </script>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
