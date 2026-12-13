@@ -55,12 +55,12 @@ export const personal = {
 
   // Level 2 — exactly 6 entries (6 pairs).
   memoryCards: [
-    { photo: "photos/01.jpeg", caption: "Our first date at ___" }, // TODO
-    { photo: "photos/02.jpeg", caption: "That time you were looking awesome in this dress" }, // TODO
-    { photo: "photos/03.jpeg", caption: "Our trip to nodir par" }, // TODO
-    { photo: "photos/04.jpeg", caption: "I felt peace" }, // TODO
-    { photo: "photos/05.jpeg", caption: "The afternoon we had really fun together" }, // TODO
-    { photo: "photos/06.jpeg", caption: "Your prettiest version" }, // TODO
+    { photo: "photos/1.jpeg", caption: "Our first date at ___" }, // TODO
+    { photo: "photos/2.jpeg", caption: "That time you were looking awesome in this dress" }, // TODO
+    { photo: "photos/3.jpeg", caption: "Our trip to nodir par" }, // TODO
+    { photo: "photos/4.jpeg", caption: "I felt peace" }, // TODO
+    { photo: "photos/5.jpeg", caption: "The afternoon we had really fun together" }, // TODO
+    { photo: "photos/6.jpeg", caption: "Your prettiest version" }, // TODO
   ] as MemoryCard[],
 
   // Level 4 — 5 to 8 questions. `answer` is 0-based.
@@ -74,11 +74,11 @@ export const personal = {
 
   // Finale slideshow — 8 to 15 photos. Caption can be "".
   slideshow: [
-    { photo: "photos/12.jpg", caption: "" },
-    { photo: "photos/13.jpg", caption: "" },
-    { photo: "photos/14.jpg", caption: "" },
-    { photo: "photos/15.jpg", caption: "" },
-    { photo: "photos/16.jpg", caption: "" },
+    { photo: "photos/12.jpeg", caption: "" },
+    { photo: "photos/13.jpeg", caption: "" },
+    { photo: "photos/14.jpeg", caption: "" },
+    { photo: "photos/15.jpeg", caption: "" },
+    { photo: "photos/16.jpeg", caption: "" },
     { photo: "photos/17.jpeg", caption: "" },
   ] as SlidePhoto[],
 
