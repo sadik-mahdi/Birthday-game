@@ -35,7 +35,7 @@ export interface SlidePhoto {
 }
 
 export const personal = {
-  herName: "SAIMA ", // TODO
+  herName: "SAIMA",
   nickname: "Tanni", // TODO
   myName: "Sadik", // TODO
   birthdayAge: 24, // optional; 0 = don't show
@@ -86,7 +86,7 @@ export const personal = {
   // "handwriting" (Caveat font) or "rounded" (the game's normal font).
   letterStyle: "handwriting" as "handwriting" | "rounded",
 
-  letter: `My love,\n\nWrite the real letter here…\n\nForever yours,\nME`, // TODO
+  letter: `Dear Saima,\n\nHappy 24th birthday, my Tanni! 💖\n\nFrom that first meeting in front of AB4 to our trip to nodir par, every moment with you has become my favourite memory.\n\nYour smile is still the best thing I've ever seen, and I'm so lucky I get to see it every day.\n\nThank you for being you. I can't wait for all the adventures still to come.\n\nForever yours,\nSadik`,
 
   // Must be a file you own/bought or a royalty-free track. "" = no song.
   song: "audio/our-song.mp3",
